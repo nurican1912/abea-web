@@ -8,6 +8,7 @@ import { LatestPublications } from '@/components/sections/home/LatestPublication
 import { PartnersStrip } from '@/components/sections/home/PartnersStrip';
 import { ValuesSection } from '@/components/sections/home/ValuesSection';
 import { WorkAreasSection } from '@/components/sections/home/WorkAreasSection';
+import { PUBLICATIONS_PATH } from '@/components/sections/yayinlar/publication-config';
 import { resolveLocale } from '@/i18n/locale';
 import { getCollection, getNavigation, getPage } from '@/lib/content';
 import { pageMetadata } from '@/lib/seo';
@@ -42,6 +43,8 @@ export default async function HomePage({ params }: PageProps<'/[locale]'>) {
   ]);
 
   const partners = [...partnerGroups.flatMap((group) => group.partners), ...funders];
+  // Yayınlar menüde gizliyse (navigation.json → hidden) ana sayfadaki bölümü de gizli.
+  const showPublications = navigation.main.some((item) => item.href === PUBLICATIONS_PATH);
 
   return (
     <>
@@ -61,7 +64,7 @@ export default async function HomePage({ params }: PageProps<'/[locale]'>) {
       {/* 5 */}
       <ValuesSection content={page.values} values={values} />
       {/* 6 */}
-      <LatestPublications content={page.publications} publications={publications} />
+      {showPublications && <LatestPublications content={page.publications} publications={publications} />}
       {/* 7 */}
       <PartnersStrip content={page.partners} partners={partners} />
       {/* 8 — son çağrı en altta */}

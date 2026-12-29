@@ -42,13 +42,20 @@ async function loadNavigation(): Promise<Navigation> {
 export type NavigationView = Localized<Navigation>;
 export type NavLinkView = NavigationView['cta'];
 
-export async function getNavigation(locale: Locale): Promise<NavigationView> {
+/** Gizli (`hidden`) başlıklar dahil tüm menü — yol satırı ve genel bakış sayfaları içindir. */
+async function getFullNavigation(locale: Locale): Promise<NavigationView> {
   return localize(await loadNavigation(), locale);
+}
+
+/** Menülerde gösterilen başlıklar: gizli olanlar düşer (sayfaları yine açılır). */
+export async function getNavigation(locale: Locale): Promise<NavigationView> {
+  const navigation = await getFullNavigation(locale);
+  return { ...navigation, main: navigation.main.filter((item) => !item.hidden) };
 }
 
 /** Bir sayfanın menüdeki üst başlıkları — ör. Ekibimiz için [Hakkımızda]. Yol satırında kullanılır. */
 export async function getParents(path: AppPathname, locale: Locale): Promise<NavLinkView[]> {
-  const navigation = await getNavigation(locale);
+  const navigation = await getFullNavigation(locale);
 
   for (const item of navigation.main) {
     if (isNavGroup(item) && item.children.some((child) => child.href === path)) {
@@ -66,7 +73,7 @@ export interface SectionView {
 
 /** Menü başlığı + alt sayfaları (açıklamalarıyla) — başlıkların genel bakış sayfaları için. */
 export async function getSection(groupPath: AppPathname, locale: Locale): Promise<SectionView> {
-  const navigation = await getNavigation(locale);
+  const navigation = await getFullNavigation(locale);
   const group = navigation.main.find((item) => item.href === groupPath);
 
   if (!group || !isNavGroup(group)) {
