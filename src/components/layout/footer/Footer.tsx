@@ -22,9 +22,10 @@ export async function Footer({ locale }: { locale: Locale }) {
     getTranslations({ locale, namespace: 'Footer' }),
   ]);
 
-  // İlk iki başlık kendi sütununda; kalan menü öğeleri üçüncü sütunda alt alta.
-  const [first, second, ...rest] = navigation.main;
-  const columns = [[first], [second], rest];
+  // Hakkımızda ile altındaki Hikâyemiz (alt menüsü yok) ilk sütunda; kalan her başlık kendi sütununda.
+  // shortcut: 3 sütunluk ızgaraya göre; Yayınlar menüye dönerse 4. sütun alt satıra kayar, o zaman düzen yeniden ele alınmalı.
+  const [about, story, ...rest] = navigation.main;
+  const columns = [[about, story], ...rest.map((item) => [item])];
   const socials = footer.socials.filter((social) => social.url);
 
   return (
