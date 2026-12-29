@@ -27,6 +27,8 @@ export type Localized<T> = T extends LocalizedText
 export interface NavLink {
   label: LocalizedText;
   href: AppPathname;
+  /** `true` → menülerde görünmez; sayfası ve yol satırı çalışmaya devam eder. */
+  hidden?: boolean;
 }
 
 /** Alt menüsü olan başlık. Tıklanınca sayfaya gitmez, alt menüyü açar. */
@@ -35,6 +37,8 @@ export interface NavGroup {
   /** Grubun kök adresi — aktif menüyü bulmak ve yönlendirme için. */
   href: AppPathname;
   children: NavLink[];
+  /** `true` → menülerde görünmez; sayfası ve yol satırı çalışmaya devam eder. */
+  hidden?: boolean;
 }
 
 export type NavItem = NavLink | NavGroup;

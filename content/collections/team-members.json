@@ -13,8 +13,8 @@
     "board": "yonetim",
     "status": "asil",
     "bio": {
-      "tr": "Afet Bilinci Derneği'nin kurucusu ve başkanı. 2001'den bu yana Afyon Kocatepe Üniversitesi İktisat Bölümü'nde görev yapıyor; 2013'te teknoloji transferi ve teknolojik yetenek üzerine doktorasını tamamladı, 2018'de doçent oldu. Çalışmaları yenilik ve yerli üretim ekonomisi ile afet ve göç ekonomisine odaklanıyor. \"Afetlerle Kalkınma: Tecrübeler, Politikalar ve Beklentiler\" (2016) kitabının editörü; Afetlerle Kalkınma Platformu ile Yerli Yeşil Yeni Platformu'nun koordinatörlüğünü yürütüyor.",
-      "en": "Founder and president of the Disaster Awareness Association. He has worked in the Department of Economics at Afyon Kocatepe University since 2001, finished his PhD on technology transfer and technological capability in 2013, and became an associate professor in 2018. His work focuses on innovation and domestic production economics, and on the economics of disasters and migration. He edited the book \"Afetlerle Kalkınma\" (Development Through Disasters, 2016) and coordinates the Development Through Disasters Platform and the Yerli Yeşil Yeni (Domestic Green New) Platform."
+      "tr": "Kalkınma iktisatçısı Murad Tiryakioğlu, iklim, afet, sanayi ve sosyal politikaların kesişiminde yeşil dönüşüm, adil geçiş ve dirençlilik üzerine çalışıyor. Akademik bilgiyi kamu politikası tasarımı ve saha uygulamalarıyla buluşturuyor. Afet Bilinci Derneği'nin kurucusu ve Yönetim Kurulu Başkanı, 2017'den bu yana Yerli Yeşil Yeni girişiminin koordinatörü.",
+      "en": "Development economist Murad Tiryakioğlu works on green transformation, just transition and resilience at the intersection of climate, disaster, industrial and social policy, bringing academic knowledge together with public policy design and fieldwork. Tiryakioğlu is the founder and Chair of the Board of the Disaster Awareness Association, and has coordinated the Yerli Yeşil Yeni (Domestic Green New) initiative since 2017."
     },
     "photo": "/images/team/murad-tiryakioglu.jpg",
     "links": [
@@ -36,6 +36,10 @@
     },
     "board": "yonetim",
     "status": "asil",
+    "bio": {
+      "tr": "İnsani yardım ve kalkınma alanlarında 13 yılı aşkın deneyime sahip Ş. Serkan Denli, Humanitarian Consultancy Group'un kurucu ortağı. BM kuruluşları ve uluslararası STK'lar için araştırma, değerlendirme ve teknik danışmanlık çalışmaları yürütüyor. Afetlere hazırlık, afet sonrası iyileşme, göç ve çocuk işçiliği alanlarına odaklanıyor.",
+      "en": "With more than 13 years of experience in humanitarian aid and development, Ş. Serkan Denli is a co-founder of Humanitarian Consultancy Group. Denli carries out research, evaluation and technical advisory work for UN agencies and international NGOs, focusing on disaster preparedness, post-disaster recovery, migration and child labor."
+    },
     "photo": "/images/team/serkan-denli.jpg"
   },
   {
@@ -47,6 +51,10 @@
     },
     "board": "yonetim",
     "status": "asil",
+    "bio": {
+      "tr": "Hacettepe Üniversitesi Felsefe Bölümü mezunu olan Ceren Suntekin, aynı üniversitede sosyal hizmet alanında yüksek lisans yaptı. 2000 yılından bu yana insan hakları, çocuk hakları, çocuk ve gençlik katılımı, çocuk güvenliği ve toplumsal cinsiyet eşitliği alanlarında çalışıyor. Sivil toplum kuruluşları ve yerel yönetimlerde program ve politika geliştirme süreçlerinde görev aldı. Bağımsız uzman olarak hak temelli, katılımcı ve kapsayıcı yaklaşımların yaygınlaşmasına yönelik eğitim, danışmanlık, mentorluk ve kurumsal kapasite geliştirme çalışmaları yürütüyor.",
+      "en": "A graduate of Hacettepe University's Department of Philosophy, Ceren Suntekin also earned a master's degree in social work from the same university. Since 2000, Suntekin has worked on human rights, children's rights, child and youth participation, child safeguarding and gender equality, taking part in program and policy development at civil society organizations and local governments. As an independent expert, Suntekin provides training, consultancy, mentoring and institutional capacity-building to spread rights-based, participatory and inclusive approaches."
+    },
     "photo": "/images/team/ceren-suntekin.jpg"
   },
   {
@@ -57,7 +65,12 @@
       "en": "Board Member"
     },
     "board": "yonetim",
-    "status": "asil"
+    "status": "asil",
+    "bio": {
+      "tr": "Özel sektör, kamu ve sivil toplum deneyimini bir araya getiren Yılmaz Ülkütaş, 2017'den bu yana Afyonkarahisar Belediyesi'nde görev yapıyor. Yerli Yeşil Yeni Kooperatifi'nin kurucu ortakları arasında yer alıyor. Afet Bilinci Derneği Yönetim Kurulu Üyesi olarak kurumların ve mahallelerin afetlere hazırlık kapasitesini güçlendiren çalışmalara katkı sunuyor.",
+      "en": "Bringing together experience from the private sector, the public sector and civil society, Yılmaz Ülkütaş has worked at Afyonkarahisar Municipality since 2017. Ülkütaş is one of the co-founders of the Yerli Yeşil Yeni Cooperative and, as a Board Member of the Disaster Awareness Association, contributes to work that strengthens the disaster preparedness of institutions and neighborhoods."
+    },
+    "photo": "/images/team/yilmaz-ulkutas.jpg"
   },
   {
     "id": "gizem-ogutcu-ulas",
@@ -68,6 +81,10 @@
     },
     "board": "yonetim",
     "status": "asil",
+    "bio": {
+      "tr": "Gizem Öğütçü Ulaş, ekolojik inovasyon, sürdürülebilir finans, dijital dönüşüm ve yapay zekâ üzerine çalışıyor. Doktora araştırmasıyla ODTÜ Yılın Tezi Ödülü'ne layık görüldü, 2024–2025 yıllarında Imperial College London'da misafir araştırmacı olarak bulundu. Başkent Üniversitesi Yönetim Bilişim Sistemleri Bölümü'nde öğretim üyesi olarak görev yapıyor.",
+      "en": "Gizem Öğütçü Ulaş, a faculty member in the Department of Management Information Systems at Başkent University, works on ecological innovation, sustainable finance, digital transformation and artificial intelligence. Öğütçü Ulaş's doctoral research won the METU Thesis of the Year Award, followed by a visiting researcher post at Imperial College London in 2024–2025."
+    },
     "photo": "/images/team/gizem-ogutcu-ulas.jpg"
   },
   {
@@ -79,50 +96,70 @@
     },
     "board": "yonetim",
     "status": "yedek",
+    "bio": {
+      "tr": "İnsan hakları hukuku ile Avrupa ve uluslararası çalışmalar alanlarında uzmanlaşan Ezgi Arslan Demirtaş, insani yardım ile kalkınma arasındaki bağı güçlendiriyor. Birleşmiş Milletler, sivil toplum ve özel sektör temsil kuruluşlarında görev aldı. Ankara'da temel ihtiyaçlar, koruma, su, sanitasyon ve eğitim programlarını yürütüyor.",
+      "en": "Specializing in human rights law and European and international studies, Ezgi Arslan Demirtaş works to strengthen the link between humanitarian aid and development. Arslan Demirtaş has held positions with the United Nations, civil society organizations and private-sector representative bodies, and currently runs basic needs, protection, water and sanitation, and education programs in Ankara."
+    },
     "photo": "/images/team/ezgi-arslan-demirtas.jpg"
   },
   {
     "id": "yeliz-erkoc-kok",
     "name": "Yeliz Erkoç Kök",
     "role": {
-      "tr": "Yönetim Kurulu Yedek Üyesi",
-      "en": "Alternate Board Member"
+      "tr": "Yönetim Kurulu Üyesi",
+      "en": "Board Member"
     },
     "board": "yonetim",
-    "status": "yedek",
+    "status": "asil",
+    "bio": {
+      "tr": "Yeliz Erkoç Kök, toplumsal fayda odaklı projeler, girişimcilik ve bilim iletişimi alanlarında çalışıyor. Uluslararası Teknoloji Transfer Profesyoneli (RTTP) olarak üniversite-sanayi iş birliğine katkı sunuyor. Sosyal İnovasyon Atölyesi Derneği'nin Yönetim Kurulu Başkanlığını yürütüyor.",
+      "en": "Yeliz Erkoç Kök works on social impact projects, entrepreneurship and science communication. As a Registered Technology Transfer Professional (RTTP), Erkoç Kök contributes to university–industry collaboration, and chairs the Board of the Social Innovation Workshop Association."
+    },
     "photo": "/images/team/yeliz-erkoc-kok.jpg"
   },
   {
     "id": "serdar-gulbahar",
     "name": "Serdar Gülbahar",
     "role": {
-      "tr": "Yönetim Kurulu Yedek Üyesi",
-      "en": "Alternate Board Member"
+      "tr": "Yönetim Kurulu Üyesi",
+      "en": "Board Member"
     },
     "board": "yonetim",
-    "status": "yedek",
+    "status": "asil",
+    "bio": {
+      "tr": "Serdar Gülbahar, toplumsal dayanışma, gönüllülerin örgütlenmesi ve yerel kapasitenin güçlendirilmesi için çalışıyor. TEGV'in Afyonkarahisar biriminde 13 yıl boyunca çocuklara ve gençlere yönelik eğitim çalışmalarında yer aldı. Afet dönemlerinde gönüllü organizasyonu ve saha çalışmalarında aktif görev üstlendi.",
+      "en": "Serdar Gülbahar works for social solidarity, volunteer organizing and stronger local capacity. For 13 years, Gülbahar took part in educational programs for children and young people at the Afyonkarahisar unit of the Educational Volunteers Foundation of Turkey (TEGV), and has played an active role in volunteer coordination and fieldwork during disasters."
+    },
     "photo": "/images/team/serdar-gulbahar.jpg"
   },
   {
     "id": "orkun-dogan",
     "name": "Orkun Doğan",
     "role": {
-      "tr": "Yönetim Kurulu Yedek Üyesi",
-      "en": "Alternate Board Member"
+      "tr": "Yönetim Kurulu Üyesi",
+      "en": "Board Member"
     },
     "board": "yonetim",
-    "status": "yedek",
+    "status": "asil",
+    "bio": {
+      "tr": "Ekonomist ve kooperatifçilik uzmanı Orkun Doğan, Özyeğin Üniversitesi Sürdürülebilirlik Platformu'nda sosyal ve dayanışma ekonomileri üzerine çalışıyor. Yerküre Yerel Çalışmalar Kooperatifi ile Dissensus Araştırma'nın kurucu ortağı. Saha deneyimini, yerel yönetimlerin ve toplulukların afetler karşısında güçlenmesi için kullanıyor.",
+      "en": "Economist and cooperative specialist Orkun Doğan works on social and solidarity economies at Özyeğin University's Sustainability Platform. Doğan is a co-founder of the Yerküre Local Studies Cooperative and Dissensus Research, and draws on field experience to help local governments and communities grow stronger in the face of disasters."
+    },
     "photo": "/images/team/orkun-dogan.jpg"
   },
   {
     "id": "dalya-hazar",
     "name": "Dalya Hazar",
     "role": {
-      "tr": "Yönetim Kurulu Yedek Üyesi",
-      "en": "Alternate Board Member"
+      "tr": "Yönetim Kurulu Üyesi",
+      "en": "Board Member"
     },
     "board": "yonetim",
-    "status": "yedek",
+    "status": "asil",
+    "bio": {
+      "tr": "Şehir plancısı Dalya Hazar, kentsel tasarım, müşterekler ve yerel sürdürülebilir kalkınma alanlarında altmışın üzerinde bilimsel yayına imza attı. 2022'de doçent oldu, 2024'te İzmir Planlama Ajansı'nda Vizyon 2074 Strateji Ofisi Koordinatörlüğü yaptı. 2025'ten bu yana Türkiye Sağlıklı Kentler Birliği'nde görev alıyor.",
+      "en": "Urban planner Dalya Hazar has authored more than sixty scholarly publications on urban design, the commons and local sustainable development. Hazar became an associate professor in 2022 and in 2024 coordinated the Vision 2074 Strategy Office at the İzmir Planning Agency. Since 2025, Hazar has worked with the Healthy Cities Association of Türkiye."
+    },
     "photo": "/images/team/dalya-hazar.jpg"
   },
   {
@@ -134,6 +171,10 @@
     },
     "board": "denetim",
     "status": "asil",
+    "bio": {
+      "tr": "Hande Soğancılar, yaklaşık 12 yıldır kadınların ekonomik güçlenmesi, istihdam ve geçim kaynakları alanlarında çalışıyor. Ulusal ve uluslararası kuruluşlarla, kırılgan gruplardaki kadınların ekonomik hayata katılımını destekleyen programlar tasarlayıp yönetti. Kadir Has Üniversitesi'nde Kadın Çalışmaları doktorasını sürdürüyor.",
+      "en": "For about 12 years, Hande Soğancılar has worked on women's economic empowerment, employment and livelihoods. With national and international organizations, Soğancılar has designed and managed programs that support the economic participation of women from vulnerable groups, and is currently pursuing a PhD in Women's Studies at Kadir Has University."
+    },
     "photo": "/images/team/hande-sogancilar.jpg"
   },
   {
@@ -145,6 +186,10 @@
     },
     "board": "denetim",
     "status": "asil",
+    "bio": {
+      "tr": "Bilkent ve Maryland üniversitelerinde iktisat eğitimi alan Eda Emil Sever, projelerin çıktısının ötesine geçerek etkisine odaklanıyor. Dünya Bankası, Vital Voices ve Rise Against Hunger gibi kuruluşlarda izleme, değerlendirme ve araştırma danışmanlığı yaptı. Etki ölçümü, şeffaf raporlama ve risklerin azaltılması konularında projelere destek veriyor.",
+      "en": "Having studied economics at Bilkent University and the University of Maryland, Eda Emil Sever looks beyond project outputs to focus on their impact. Sever has provided monitoring, evaluation and research consultancy to organizations such as the World Bank, Vital Voices and Rise Against Hunger, and supports projects on impact measurement, transparent reporting and risk reduction."
+    },
     "photo": "/images/team/eda-emil-sever.jpg"
   },
   {
@@ -156,6 +201,10 @@
     },
     "board": "denetim",
     "status": "asil",
+    "bio": {
+      "tr": "Doktorasında kriz iletişimi üzerine uzmanlaşan Rıdvan Öner, bilgisini afet sahasına taşıdı. 2023 depremlerinin ardından Hatay'da su ve sanitasyon ekibine liderlik etti. Hayata Destek Derneği'nde proje müdürü olarak kentsel hazırlık ve afet risk yönetimi çalışmalarını yürütüyor.",
+      "en": "Having specialized in crisis communication during doctoral studies, Rıdvan Öner brought that expertise to the disaster field. After the 2023 earthquakes, Öner led the water and sanitation team in Hatay. As a project manager at Support to Life (Hayata Destek Derneği), Öner runs urban preparedness and disaster risk management work."
+    },
     "photo": "/images/team/ridvan-oner.jpg"
   },
   {
@@ -167,6 +216,10 @@
     },
     "board": "denetim",
     "status": "yedek",
+    "bio": {
+      "tr": "Afet gönüllülüğüne, Afet Bilinci Derneği'nin temelini oluşturan öğrenci topluluğunda başlayan Hakan Polat, bu bağı bugün de sürdürüyor. Uluslararası müteahhitlik, enerji ve dış ticaret sektörlerinde on yılı aşkın finans ve bütçe yönetimi deneyimine sahip. Denetim Kurulu Yedek Üyesi olarak derneğin mali işleyişinin şeffaflığına ve hesap verebilirliğine katkı sunuyor.",
+      "en": "Hakan Polat began volunteering in disaster work in the student community that laid the foundations of the Disaster Awareness Association, and keeps that bond alive today. Polat brings more than ten years of finance and budget management experience in international contracting, energy and foreign trade. As an Alternate Member of the Audit Board, Polat contributes to the transparency and accountability of the association's finances."
+    },
     "photo": "/images/team/hakan-polat.jpg"
   },
   {
@@ -178,6 +231,10 @@
     },
     "board": "denetim",
     "status": "yedek",
+    "bio": {
+      "tr": "Ekonomist ve iletişim profesyoneli Kezban Karaboğa, gazeteciliğin kamusal sorumluluğunu ekonominin analitik bakışıyla birleştiriyor. Yedi yılı aşkın süre önde gelen medya kuruluşlarında çalıştı, akademik çalışmalarıyla Prof. Dr. Gülten Kazgan adına verilen ödüle değer görüldü. Kurucusu olduğu bağımsız dijital yayın Bifayn'da ekonomi, eğitim ve teknolojiyi veriye dayalı bir yaklaşımla ele alıyor.",
+      "en": "Economist and communications professional Kezban Karaboğa combines journalism's public responsibility with the analytical lens of economics. Karaboğa worked for more than seven years at leading media organizations and received the award named after Prof. Dr. Gülten Kazgan for academic work. At Bifayn, the independent digital publication Karaboğa founded, economics, education and technology are covered through a data-driven approach."
+    },
     "photo": "/images/team/kezban-karaboga.jpg"
   },
   {
@@ -189,6 +246,10 @@
     },
     "board": "denetim",
     "status": "yedek",
+    "bio": {
+      "tr": "Kerim Özcan, işletme alanındaki doktorasını Afyon Kocatepe Üniversitesi'nde tamamladı, İngiltere'de Leicester ve Keele üniversitelerinde misafir araştırmacı olarak çalıştı. 2012'den bu yana Ankara Yıldırım Beyazıt Üniversitesi İşletme Fakültesi'nde görev yapıyor, 2018'den beri çalışmalarını profesör olarak sürdürüyor.",
+      "en": "Kerim Özcan completed a PhD in business administration at Afyon Kocatepe University and worked as a visiting researcher at the universities of Leicester and Keele in the UK. Özcan has been at the Faculty of Business at Ankara Yıldırım Beyazıt University since 2012 and has held the title of professor since 2018."
+    },
     "photo": "/images/team/kerim-ozcan.jpg"
   },
   {
@@ -199,6 +260,10 @@
       "en": "Ethics Board Member"
     },
     "board": "etik",
+    "bio": {
+      "tr": "Eda Tanoğlu, Acıbadem Üniversitesi Teknoloji Transfer Ofisi Müdürü olarak sağlık ve yaşam bilimlerinde araştırmayı sanayi ve girişimcilikle buluşturuyor. Kariyerine 2004'te kamuda Avrupa Birliği programlarıyla başladı, DOKAP ve DOKA'da bölgesel kalkınma çalışmalarında görev aldı. Doktorasında dijital sağlık teknolojilerini döngüsel ve yeşil ekonomi perspektifinden inceledi.",
+      "en": "As Director of the Technology Transfer Office at Acıbadem University, Eda Tanoğlu connects research in health and life sciences with industry and entrepreneurship. Tanoğlu began a public-sector career in 2004 working on European Union programs, then took part in regional development work at DOKAP and DOKA. Tanoğlu's doctoral research examined digital health technologies from the perspective of the circular and green economy."
+    },
     "photo": "/images/team/eda-tanoglu.jpg"
   },
   {
@@ -208,7 +273,12 @@
       "tr": "Etik Kurulu Üyesi",
       "en": "Ethics Board Member"
     },
-    "board": "etik"
+    "board": "etik",
+    "bio": {
+      "tr": "İktisat politikası alanında doktora yapan Saba Yağcı, 2011–2025 yılları arasında Ümraniye Belediyesi'nde proje uzmanı olarak çalıştı. Mart 2025'ten bu yana İstanbul Medeniyet Üniversitesi'nde öğretim görevlisi. Bilimce Derneği'nin Yönetim Kurulu Başkanlığını yürütüyor.",
+      "en": "Saba Yağcı, who holds a PhD in economic policy, worked as a project specialist at Ümraniye Municipality from 2011 to 2025. Since March 2025, Yağcı has been a lecturer at İstanbul Medeniyet University, and also chairs the Board of the Bilimce Association."
+    },
+    "photo": "/images/team/saba-yagci.jpg"
   },
   {
     "id": "asli-albayrak",
@@ -218,6 +288,10 @@
       "en": "Ethics Board Member"
     },
     "board": "etik",
+    "bio": {
+      "tr": "Kurumsal iletişimde yaklaşık yirmi yıllık deneyime sahip Aslı Albayrak, Çeşme Belediyesi'nde Alaçatı Ot Festivali'nin de aralarında bulunduğu ödüllü festival ve etkinlikleri yönetti. WWF-Türkiye'nin \"Plastik Atıksız Çeşme\" projesine danışmanlık yaptı, Yaşar Üniversitesi'nde ders verdi. Serbest iletişim danışmanı olarak etkinlik ve sosyal medya yönetimi alanında çalışıyor.",
+      "en": "With nearly twenty years of experience in corporate communications, Aslı Albayrak led award-winning festivals and events at Çeşme Municipality, including the Alaçatı Herb Festival. Albayrak has advised WWF-Türkiye's \"Plastic-Free Çeşme\" project, taught at Yaşar University, and now works as a freelance communications consultant specializing in events and social media management."
+    },
     "photo": "/images/team/asli-albayrak.jpg"
   },
   {
@@ -229,6 +303,10 @@
     },
     "board": "etik",
     "status": "yedek",
+    "bio": {
+      "tr": "Meslek hayatına editörlükle başlayan Ceyla Altındiş, NTV Tarih başta olmak üzere çeşitli yayınlardaki birikimini sivil topluma taşıdı. 10 yılı aşkın süredir Hayata Destek Derneği'nde iletişim ve kaynak geliştirme yöneticisi olarak çalışıyor. 2020'de kurduğu, derneğin sosyal girişimi Destekar'ı yönetiyor.",
+      "en": "Ceyla Altındiş began as an editor and brought experience from publications such as NTV Tarih into civil society. For more than ten years, Altındiş has worked as communications and resource development manager at Support to Life (Hayata Destek Derneği), and also runs Destekar, the association's social enterprise, founded by Altındiş in 2020."
+    },
     "photo": "/images/team/ceyla-altindis.jpg"
   },
   {
